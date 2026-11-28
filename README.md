@@ -1,150 +1,106 @@
-<h3 align="center">Hello </h3>
+<p align="center">
+  <a href="https://owa-labs.vercel.app/">
+    <img src="https://raw.githubusercontent.com/scncvk19/website_OWA_LABS/main/public/images/owa-labs-logo.webp" width="100" alt="OWA Labs logo" />
+  </a>
+</p>
+
+<h2 align="center">OWA Labs</h2>
 
 <p align="center">
-  <sub>IT Systems Integration · Homelab · Self-Hosting · Software Development · 3D Printing · CAD</sub>
+  <sub>IT Systems Integration · Automation · Self-Hosting · Software Development · 3D Printing · CAD</sub>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=scncvk19&label=Profile+views&style=flat" alt="Profile views" />
+  <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=flat" alt="OWA Labs website" /></a>
+  <img src="https://komarev.com/ghpvc/?username=scncvk19&label=Profile+views&style=flat&color=4F6D5A" alt="Profile views" />
 </p>
 
 ---
 
 ### About Me
 
-I'm currently retraining to become an IT Specialist in System Integration  
-(*Fachinformatiker für Systemintegration*). Long time and extensive experience in a career as a technical manager
+After 15 years of service in the German Armed Forces, followed by several years in industrial operations and team leadership, I decided to turn my passion for technology into a new career.
 
-IT has become much more than just my career path. I spend a lot of my free time experimenting with servers, Linux, networks, Docker, self-hosted services and my own software projects.
+I'm currently retraining to become an IT Specialist in System Integration (*Fachinformatiker für Systemintegration*).
 
-I also enjoy 3D printing, CAD and like combining software and hardware whenever possible.
+My professional background has taught me the importance of responsibility, teamwork, reliability and structured problem-solving.
 
-Most of the things I build started because I wanted to solve a problem for myself or simply wanted to know if I could make it work.
+Through OWA Labs, I explore and develop practical solutions in software development, IT infrastructure, process automation, system integration and self-hosting.
 
-- Currently studying IT Systems Integration
-- Running and experimenting with my own homelab
-- Interested in Linux, Azure, networking, Docker and self-hosting
-- Building web, Android and Python applications
-- 3D printing and designing my own models
-- Always learning something new
+I also enjoy working with hardware, 3D printing, CAD and prototyping, especially when I can combine them with software.
+
+Most of my projects start with a simple question: Can I build a better solution myself?
+
+I'm curious by nature, enjoy sharing knowledge and believe that there is always something new to learn.
 
 ---
 
-### Projects
+### Featured Projects
 
-#### [Tabataki](https://github.com/scncvk19/tabataki-android)
+#### [Extrudium](https://github.com/scncvk19/Extrudium)
 
-An Android app for interval and Tabata training.
+A local-first application for managing my 3D printing workflow, including printers, filament inventory, print history, maintenance and cost calculations.
 
-It started as a personal project because of my interest in fitness and gradually grew into a complete Android application with configurable workouts, routines and local data storage.
+`Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLAlchemy` · `PostgreSQL` · `Docker`
 
-Built with:
-
-`Kotlin` · `Jetpack Compose` · `Room` · `DataStore` · `GitHub Actions`
-
-Signed Android releases are available directly through GitHub.
-
----
-
-#### Extrudium
-
-A project for managing my 3D printing workflow.
-
-The idea behind Extrudium is to bring printers, filament inventory, print jobs, material usage and cost calculations together in one place.
-
-Built with:
-
-`Python` · `FastAPI` · `Next.js` · `TypeScript` · `PostgreSQL` · `Docker`
-
-The project is currently under active development.
-
----
+Status: Active development.
 
 #### [maintenance.vik](https://github.com/scncvk19/maintenance.vik)
 
-A self-hosted management platform for properties, equipment and technical assets.
+A self-hosted application for managing properties, vehicles and equipment, with maintenance schedules, tasks, finances, contracts, documents, local OCR and a protected area for tax data.
 
-It brings maintenance schedules, tasks, finances, contracts, documents, asset history and protected tax data together in one locally hosted application.
+`Next.js` · `React` · `TypeScript` · `FastAPI` · `Python` · `PostgreSQL` · `Docker` · `Tesseract`
 
-Built with:
+Status: Release candidate.
 
-`Next.js` · `React` · `TypeScript` · `FastAPI` · `Python` · `PostgreSQL` · `Docker`
+#### [Tabataki](https://github.com/scncvk19/tabataki-android)
 
-The project was built around a practical use case and is designed to run locally without relying on a cloud database or external AI services.
+An Android app for Tabata and interval training that grew out of my interest in fitness. It includes configurable timers, workout routines, an exercise catalogue and local data storage without a required account.
 
----
+`Kotlin` · `Jetpack Compose` · `Room` · `DataStore` · `GitHub Actions`
 
-#### [OWA LABS](https://owa-labs.vercel.app)
+[Android releases](https://github.com/scncvk19/tabataki-android/releases/latest)
 
-My personal space for projects, experiments and ideas.
+#### [IT Process Automation & System Integration](https://owa-labs.vercel.app/en/projects/it-automation-integration)
 
-This is where I bring together things I'm working on around software development, self-hosting, IT infrastructure and 3D printing.
+I work on API integrations, data synchronisation and workflow automation. My Python-based ticket and calendar integration focuses on change detection, duplicate prevention and error handling. Separately, I evaluate n8n workflows for additional integrations.
 
----
+`Python` · `n8n` · `REST APIs` · `OData` · `Exchange EWS` · `SQLite` · `PostgreSQL` · `Docker`
 
-### Homelab
+This portfolio does not include employer details, operational data or private source code.
 
-A big part of how I learn is through my own homelab.
+#### [OWA Labs Website](https://owa-labs.vercel.app/)
 
-Instead of only reading about technologies, I prefer running them myself, breaking things, fixing them and understanding why they work.
+My personal portfolio for documenting and sharing projects, experiments and ideas across software, infrastructure and hardware.
 
-Some of the things I'm interested in:
-
-- Linux servers
-- Docker
-- Networking
-- VPN and remote access
-- Nextcloud
-- Self-hosted applications
-- Monitoring
-- Backup strategies
-- Home infrastructure
-- Microsoft Azure
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Vercel`
 
 ---
 
-### Tech Stack
+### [OWA Labs Infrastructure](https://owa-labs.vercel.app/en/projects/owa-labs-infrastructure)
 
-#### Systems & Infrastructure
+A big part of how I learn is through my own homelab. I run and maintain a self-hosted environment for virtualisation, containerised services, networking, protected remote access and backups.
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+`Proxmox VE` · `Debian/Linux` · `Docker` · `Nextcloud` · `Immich` · `Tailscale` · `PostgreSQL`
 
-#### Development
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-</p>
+I prefer running systems myself, understanding how they work and improving them over time. Internal network and access details remain private.
 
 ---
 
-### 3D Printing
+### Technologies & Tools
 
-3D printing is one of my biggest hobbies outside traditional IT.
+| Area | Technologies |
+| --- | --- |
+| Software Development | Python, TypeScript, JavaScript, Kotlin, React, Next.js, FastAPI, Jetpack Compose |
+| Data, Backend & Automation | PostgreSQL, SQLite, SQLAlchemy, REST APIs, OData, Exchange EWS, n8n, Room, DataStore |
+| Systems & Infrastructure | Linux, Windows, Proxmox VE, Docker, Microsoft Azure, Nextcloud, Immich, Tailscale, Networking, Git, GitHub, GitHub Actions |
+| Hardware & Prototyping | CAD, 3D Printing, Raspberry Pi, Intel RealSense, Prototyping |
 
-I enjoy designing parts, experimenting with different materials and improving the workflow around my printers.
+---
 
-You can find some of my models here:
+### [3D Printing & Prototyping](https://owa-labs.vercel.app/en/projects/3d-printing-prototyping)
 
-<p>
-  <a href="https://www.printables.com/@SerCev_1182505">
-    <img src="https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white" />
-  </a>
-
-  <a href="https://cults3d.com/de/benutzer/OWA-Lab/3d-modelle">
-    <img src="https://img.shields.io/badge/Cults3D-333333?style=for-the-badge" />
-  </a>
-</p>
+I enjoy designing functional parts, experimenting with materials and improving the workflow around my printers. My projects often combine CAD, FDM printing, hardware and software to solve practical problems.
 
 ---
 
@@ -157,20 +113,14 @@ You can find some of my models here:
 
 ---
 
-### Get in Touch
+### Connect & Collaborate
 
-I'm always interested in talking about homelabs, Linux, self-hosting, 3D printing or software projects.
-
-If you're working on something similar or just want to exchange ideas, feel free to reach out.
+I'm always interested in exchanging ideas about IT, automation, homelabs, software development and 3D printing.
 
 <p>
-  <a href="https://owa-labs.vercel.app">
-    <img src="https://img.shields.io/badge/OWA_LABS-Website-333333?style=for-the-badge" />
-  </a>
-
-  <a href="https://github.com/scncvk19">
-    <img src="https://img.shields.io/badge/GitHub-scncvk19-181717?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=for-the-badge" alt="OWA Labs website" /></a>
+  <a href="https://www.linkedin.com/in/sercan-%C3%A7evik-895987264/"><img src="https://img.shields.io/badge/LinkedIn-4F6D5A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://discord.gg/VQhcZdJWTX"><img src="https://img.shields.io/badge/Discord-4F6D5A?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 ---
