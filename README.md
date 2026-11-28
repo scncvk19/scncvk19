@@ -43,7 +43,7 @@ A local-first application for managing my 3D printing workflow, including printe
 
 `Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLAlchemy` · `PostgreSQL` · `Docker`
 
-Status: Development paused following the release of [Prusa Connect Local](https://github.com/prusa3d/prusa-connect) as a public beta on 17 November 2026.
+Status: New direction — planned open-source contributions to [Prusa Connect Local](https://github.com/prusa3d/prusa-connect). The standalone Extrudium application is preserved; I aim to adapt suitable features and submit them upstream for review.
 
 #### [maintenance.vik](https://github.com/scncvk19/maintenance.vik)
 
