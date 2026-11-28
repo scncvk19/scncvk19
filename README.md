@@ -43,7 +43,7 @@ A local-first application for managing my 3D printing workflow, including printe
 
 `Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLAlchemy` · `PostgreSQL` · `Docker`
 
-Status: Active development.
+Status: Development paused following the release of [Prusa Connect Local](https://github.com/prusa3d/prusa-connect) as a public beta on 17 November 2026.
 
 #### [maintenance.vik](https://github.com/scncvk19/maintenance.vik)
 
