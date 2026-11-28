@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://owa-labs.vercel.app/">
-    <img src="https://raw.githubusercontent.com/scncvk19/website_OWA_LABS/main/public/images/owa-labs-logo.webp" width="100" alt="OWA Labs logo" />
+    <img src="./profile/owa-labs-logo.webp" width="100" alt="OWA Labs logo" />
   </a>
 </p>
 
