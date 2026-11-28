@@ -102,6 +102,18 @@ I prefer running systems myself, understanding how they work and improving them 
 
 I enjoy designing functional parts, experimenting with materials and improving the workflow around my printers. My projects often combine CAD, FDM printing, hardware and software to solve practical problems.
 
+
+You can find some of my models here:
+
+<p>
+  <a href="https://www.printables.com/@SerCev_1182505">
+    <img src="https://img.shields.io/badge/Printables-FA6831?style=for-the-badge&logo=printables&logoColor=white" alt="Printables" />
+  </a>
+  <a href="https://cults3d.com/de/benutzer/OWA-Lab/3d-modelle">
+    <img src="https://img.shields.io/badge/Cults3D-333333?style=for-the-badge" alt="Cults3D" />
+  </a>
+</p>
+
 ---
 
 ### GitHub Stats
@@ -120,7 +132,6 @@ I'm always interested in exchanging ideas about IT, automation, homelabs, softwa
 <p>
   <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=for-the-badge" alt="OWA Labs website" /></a>
   <a href="https://www.linkedin.com/in/sercan-%C3%A7evik-895987264/"><img src="https://img.shields.io/badge/LinkedIn-4F6D5A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://discord.gg/VQhcZdJWTX"><img src="https://img.shields.io/badge/Discord-4F6D5A?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 ---
