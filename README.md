@@ -119,8 +119,8 @@ You can find some of my models here:
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="./profile/stats.svg" alt="GitHub Stats" />
-  <img height="165" src="./profile/top-langs.svg" alt="Top Languages" />
+  <img height="165" src="https://raw.githubusercontent.com/scncvk19/scncvk19/stats/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="https://raw.githubusercontent.com/scncvk19/scncvk19/stats/top-langs.svg" alt="Top Languages" />
 </p>
 
 ---
