@@ -33,10 +33,18 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit generated cards
+      # main ist per Ruleset geschützt (nur Pull Requests). Die Grafiken
+      # landen deshalb auf dem eigenen Branch "stats", den README.md einbindet.
+      # Der Branch enthält immer nur einen Commit (Force-Push), damit keine
+      # Historie anwächst.
+      - name: Publish cards to stats branch
         run: |
+          cp profile/stats.svg profile/top-langs.svg "$RUNNER_TEMP/"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update GitHub stats" || exit 0
-          git push
+          git restore profile
+          git switch --orphan stats
+          cp "$RUNNER_TEMP/stats.svg" "$RUNNER_TEMP/top-langs.svg" .
+          git add stats.svg top-langs.svg
+          git commit -m "Update GitHub stats"
+          git push --force origin stats
