@@ -7,7 +7,7 @@
 <h2 align="center">OWA Labs</h2>
 
 <p align="center">
-  <sub>IT Systems Integration · Automation · Self-Hosting · Software Development · 3D Printing · CAD</sub>
+  <sub>IT Systems Integration · Process Engineering · Automation · Software Development · Self-Hosting · CAD &amp; 3D Printing</sub>
 </p>
 
 <p align="center">
@@ -25,9 +25,11 @@ I'm currently retraining to become an IT Specialist in System Integration (*Fach
 
 My professional background has taught me the importance of responsibility, teamwork, reliability and structured problem-solving.
 
+In industry, I worked on process optimisation, drying technology in production and the laboratory, and quality assurance, including several years on a HACCP team. I planned and carried out trials, analysed process data and documented the results.
+
 Through OWA Labs, I explore and develop practical solutions in software development, IT infrastructure, process automation, system integration and self-hosting.
 
-I also enjoy working with hardware, 3D printing, CAD and prototyping, especially when I can combine them with software.
+I bring these areas together in my projects: process knowledge helps me understand where a workflow needs improvement, CAD and 3D printing make ideas testable, and IT helps me automate the solution. My [technical articles and research](https://owa-labs.vercel.app/en/tech-stack) explore some of these connections.
 
 Most of my projects start with a simple question: Can I build a better solution myself?
 
@@ -95,6 +97,7 @@ I prefer running systems myself, understanding how they work and improving them 
 | Data, Backend & Automation | PostgreSQL, SQLite, SQLAlchemy, REST APIs, OData, Exchange EWS, n8n, Room, DataStore |
 | Systems & Infrastructure | Linux, Windows, Proxmox VE, Docker, Microsoft Azure, Nextcloud, Immich, Tailscale, Networking, Git, GitHub, GitHub Actions |
 | Hardware & Prototyping | CAD, 3D Printing, Raspberry Pi, Intel RealSense, Prototyping |
+| Industrial Processes & Quality | Process Optimisation, Drying Technology, Lab Trials, Statistical Analysis, HACCP |
 
 ---
 
@@ -127,7 +130,7 @@ You can find some of my models here:
 
 ### Connect & Collaborate
 
-I'm always interested in exchanging ideas about IT, automation, homelabs, software development and 3D printing.
+I'm always interested in exchanging ideas about IT, process optimisation, automation, homelabs, software development and 3D printing.
 
 <p>
   <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=for-the-badge" alt="OWA Labs website" /></a>
@@ -137,5 +140,5 @@ I'm always interested in exchanging ideas about IT, automation, homelabs, softwa
 ---
 
 <p align="center">
-  <i>Build it. Break it. Fix it. Learn from it.</i>
+  <i>Finding solutions where others see limits.</i>
 </p>
