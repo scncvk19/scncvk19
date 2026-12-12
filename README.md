@@ -135,6 +135,7 @@ I'm always interested in exchanging ideas about IT, process optimisation, automa
 <p>
   <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=for-the-badge" alt="OWA Labs website" /></a>
   <a href="https://www.linkedin.com/in/sercan-%C3%A7evik-895987264/"><img src="https://img.shields.io/badge/LinkedIn-4F6D5A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/sercev19/"><img src="https://img.shields.io/badge/Instagram-4F6D5A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
