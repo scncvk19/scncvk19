@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://owa-labs.vercel.app/">
+  <a href="https://www.owalab.tech/">
     <img src="./profile/owa-labs-logo.webp" width="100" alt="OWA Labs logo" />
   </a>
 </p>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=flat" alt="OWA Labs website" /></a>
+  <a href="https://www.owalab.tech/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=flat" alt="OWA Labs website" /></a>
   <img src="https://komarev.com/ghpvc/?username=scncvk19&label=Profile+views&style=flat&color=4F6D5A" alt="Profile views" />
 </p>
 
@@ -29,7 +29,7 @@ In industry, I worked on process optimisation, drying technology in production a
 
 Through OWA Labs, I explore and develop practical solutions in software development, IT infrastructure, process automation, system integration and self-hosting.
 
-I bring these areas together in my projects: process knowledge helps me understand where a workflow needs improvement, CAD and 3D printing make ideas testable, and IT helps me automate the solution. My [technical articles and research](https://owa-labs.vercel.app/en/tech-stack) explore some of these connections.
+I bring these areas together in my projects: process knowledge helps me understand where a workflow needs improvement, CAD and 3D printing make ideas testable, and IT helps me automate the solution. My [technical articles and research](https://www.owalab.tech/en/tech-stack) explore some of these connections.
 
 Most of my projects start with a simple question: Can I build a better solution myself?
 
@@ -63,7 +63,7 @@ An Android app for Tabata and interval training that grew out of my interest in 
 
 [Android releases](https://github.com/scncvk19/tabataki-android/releases/latest)
 
-#### [IT Process Automation & System Integration](https://owa-labs.vercel.app/en/projects/it-automation-integration)
+#### [IT Process Automation & System Integration](https://www.owalab.tech/en/projects/it-automation-integration)
 
 I work on API integrations, data synchronisation and workflow automation. My Python-based ticket and calendar integration focuses on change detection, duplicate prevention and error handling. Separately, I evaluate n8n workflows for additional integrations.
 
@@ -71,7 +71,7 @@ I work on API integrations, data synchronisation and workflow automation. My Pyt
 
 This portfolio does not include employer details, operational data or private source code.
 
-#### [OWA Labs Website](https://owa-labs.vercel.app/)
+#### [OWA Labs Website](https://www.owalab.tech/)
 
 My personal portfolio for documenting and sharing projects, experiments and ideas across software, infrastructure and hardware.
 
@@ -79,7 +79,7 @@ My personal portfolio for documenting and sharing projects, experiments and idea
 
 ---
 
-### [OWA Labs Infrastructure](https://owa-labs.vercel.app/en/projects/owa-labs-infrastructure)
+### [OWA Labs Infrastructure](https://www.owalab.tech/en/projects/owa-labs-infrastructure)
 
 A big part of how I learn is through my own homelab. I run and maintain a self-hosted environment for virtualisation, containerised services, networking, protected remote access and backups.
 
@@ -101,7 +101,7 @@ I prefer running systems myself, understanding how they work and improving them 
 
 ---
 
-### [3D Printing & Prototyping](https://owa-labs.vercel.app/en/projects/3d-printing-prototyping)
+### [3D Printing & Prototyping](https://www.owalab.tech/en/projects/3d-printing-prototyping)
 
 I enjoy designing functional parts, experimenting with materials and improving the workflow around my printers. My projects often combine CAD, FDM printing, hardware and software to solve practical problems.
 
@@ -133,7 +133,7 @@ You can find some of my models here:
 I'm always interested in exchanging ideas about IT, process optimisation, automation, homelabs, software development and 3D printing.
 
 <p>
-  <a href="https://owa-labs.vercel.app/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=for-the-badge" alt="OWA Labs website" /></a>
+  <a href="https://www.owalab.tech/"><img src="https://img.shields.io/badge/OWA_Labs-Website-4F6D5A?style=for-the-badge" alt="OWA Labs website" /></a>
   <a href="https://www.linkedin.com/in/sercan-%C3%A7evik-895987264/"><img src="https://img.shields.io/badge/LinkedIn-4F6D5A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/sercev19/"><img src="https://img.shields.io/badge/Instagram-4F6D5A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
