@@ -29,7 +29,7 @@ In industry, I worked on process optimisation, drying technology in production a
 
 Through OWA Labs, I explore and develop practical solutions in software development, IT infrastructure, process automation, system integration and self-hosting.
 
-I bring these areas together in my projects: process knowledge helps me understand where a workflow needs improvement, CAD and 3D printing make ideas testable, and IT helps me automate the solution. My [technical articles and research](https://www.owalab.tech/en/tech-stack) explore some of these connections.
+I bring these areas together in my projects: process knowledge helps me understand where a workflow needs improvement, CAD and 3D printing make ideas testable, and IT helps me automate the solution. I also share practical IT knowledge, tools and learning resources in my [IT knowledge base](https://www.owalab.tech/en/cheatsheets).
 
 Most of my projects start with a simple question: Can I build a better solution myself?
 
