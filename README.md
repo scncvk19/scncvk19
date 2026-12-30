@@ -12,6 +12,10 @@
   <a href="https://www.owalab.tech/en/tech-stack">Technologies &amp; tools</a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=scncvk19&label=Profile+views&style=flat&color=4F6D5A" alt="Profile views" />
+</p>
+
 ## Hi, I’m Sercan
 
 After 15 years in the German Armed Forces, I worked in manufacturing, as a machine operator and team leader. My work in production and the lab shaped how I troubleshoot IT systems. I compare what’s happening now with the last time everything worked, then test one change at a time.
